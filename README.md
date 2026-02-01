@@ -25,6 +25,8 @@
 
 
 #### Original bot by [@charlesbel](https://github.com/charlesbel) - refactored/updated/maintained by [@klept0](https://github.com/klept0) and a community of volunteers.
+⚠️ Upstream is archived.
+This fork uses maintenance as the default branch for minimal bugfix-only maintenance.
 
 #### PULL REQUESTS ARE WELCOME AND APPRECIATED!
 
