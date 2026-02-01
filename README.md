@@ -230,3 +230,6 @@ Fork this repo and:
 * if providing a bugfix, create a pull request into master.
 * if providing a new feature, please create a pull request into develop. Extra points if you
   update the [CHANGELOG.md](CHANGELOG.md).
+
+⚠️ Upstream is archived.  
+This fork uses `maintenance` as the default branch for minimal bugfix-only maintenance.
